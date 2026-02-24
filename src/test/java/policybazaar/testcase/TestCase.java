@@ -12,7 +12,7 @@ public class TestCase extends BaseClass
 			driver.get(url);
 			HealthInsuranceAndSelf healthinsuranceandself=new HealthInsuranceAndSelf(driver);
 			healthinsuranceandself.getHealth();
-			Thread.sleep(3000);
+			Thread.sleep(5000);
 			healthinsuranceandself.continueHealth();
 			
 		}
